@@ -1,0 +1,52 @@
+.photo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.photo-head{
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+}
+.photo-p{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Open Sans', sans-serif;
+    color: #A5C926;
+}
+.photo-h1{
+    font-size: 31px;
+    font-weight: 400;
+    font-family: 'Varela Round', sans-serif;
+    color: #111111;
+}
+.photo-cards{
+    width: 100%;
+    max-width: 1400px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-flow: row;
+    gap: 16px;
+    margin: 40px 0;    
+}
+.photo-btn-wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 120px;
+}
+.photo-btn{
+    width: 173px;
+    height: 48px;
+    border-radius: 24px;
+    background-color: #A5C926;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+.hide-card {
+    display: none !important;
+}

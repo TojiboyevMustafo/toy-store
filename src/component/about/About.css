@@ -1,0 +1,107 @@
+.about-head{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 80px;
+}
+.about-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-bottom: 120px;
+}
+.about-foot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background-color: #FFFFFF;
+    margin-left: 145px;
+    margin-right: 145px;
+    padding: 47px;
+    border-radius: 16px;
+}
+.head-p{
+    font-size: 13px;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+    color: #A5C926;
+}
+.head-h1{
+    font-size: 31px;
+    font-family: 'Varela Round', sans-serif;
+    font-weight: 400;
+    color: #111111;
+}
+.about-one{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    width: 500px;
+    height: 261px;
+}
+.about-h1{
+    font-size: 31px;
+    font-family: 'Varela Round', sans-serif;
+    font-weight: 400;
+    color: #111111;
+}
+.about-p{
+    font-size: 14px;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+    color: #999999;
+    width: 84%;
+}
+.about-btn{
+    border: none;
+    width: 145px;
+    height: 48px;
+    background-color: #A5C926;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+    border-radius: 24px;
+}
+.about-foot-one{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 527px;
+    height: 78px;
+}
+.about-foot-one h2{
+    font-size: 23px;
+    font-family: 'Varela Round', sans-serif;
+    font-weight: 400;
+    color: #111111;
+}
+.about-foot-one span{
+    color: #A5C926;
+}
+.about-foot-two{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 512px;
+    height: 47px;
+}
+.foot-input{
+    width: 376px;
+    height: 47px;
+    border: 2px solid #E5E5E5;
+    color: #F8F8F8;
+    border-radius: 24px;
+}
+.foot-btn{
+    width: 121px;
+    height: 47px;
+    background-color: #A5C926;
+    border-radius: 24px;
+    border: none;
+}

@@ -1,0 +1,96 @@
+.shop-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 120px;
+}
+.shop-one{
+    display: flex;
+    align-items: center;
+    width: 570px;
+    height: 188px;
+    border-radius: 16px;
+    gap: 20px;
+    background-color: #FFC12C;
+}
+.shop-two{
+    display: flex;
+    align-items: center;
+    width: 570px;
+    height: 188px;
+    border-radius: 16px;
+    gap: 20px;
+    background-color: #FB416B;
+}
+.shop-title{
+    font-family: 'Varela Round', sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #FFFFFF;
+}
+.shop-button{
+    border: none;
+    width: 112px;
+    height: 40px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #ffffff;
+    color: #000000;
+}
+.shop-img{
+    margin-top: -90px
+}
+.shop-box-title{
+    width: 1170px;
+    max-width: 100%;
+    margin: 120px auto 0;
+    font-family: 'Varela Round', sans-serif;
+    font-weight: 400;
+}
+.shop-box-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px auto 120px;
+}
+.shop-box{
+    width: 270px;
+    height: 340px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+.teddy{
+    padding-top: 16px;
+}
+.plush{
+    padding-top: 56px;
+}
+.dog{
+    padding-top: 56px;
+}
+.friend{
+    padding-top: 56px;
+}
+.wooden{
+    padding-top: 26px
+}
+.box-h3{
+    font-family: 'Varela Round', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #000000;
+}
+.box-btn{
+    border: none;
+    width: 92px;
+    height: 24px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: #A5C926;
+    color: #ffffff;
+    font-family: 'Varela Round', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+}

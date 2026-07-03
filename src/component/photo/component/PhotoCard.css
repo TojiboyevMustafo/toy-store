@@ -1,0 +1,15 @@
+.photo-card{
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #f8f8f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.photo-card img{
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}

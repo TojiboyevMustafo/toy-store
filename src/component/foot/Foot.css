@@ -1,0 +1,53 @@
+.foot{
+    background-color: #A5C926;
+    padding: 0 120px;
+}
+.foot-one-h1{
+    font-size: 21px;
+    font-weight: 400;
+    font-family: 'Varela Round', sans-serif;
+    color: #fff;
+}
+.foot-two-p{
+    font-size: 14px;
+    font-weight: 400;
+    font-family: 'Open Sans', sans-serif;
+    color: #fff;
+}
+.foot-start{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 20px;
+}
+.foot-two{
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+.foot-three{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.end-p{
+    font-size: 13px;
+    font-weight: 400;
+    font-family: 'Open Sans', sans-serif;
+    color: #fff;
+}
+.end-one{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.end-two{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.end{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 20px;
+    border-top: 1px solid #b3e20a;
+}
