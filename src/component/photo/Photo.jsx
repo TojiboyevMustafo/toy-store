@@ -22,9 +22,7 @@ const Photo = () => {
               const isHidden = !showAll && index >= 6;
               
               return (
-                <div key={`card-${item}`} className={isHidden ? 'hide-card' : ''}>
-                  <PhotoCard />
-                </div>
+                <PhotoCard key={`card-${item}`} className={isHidden ? 'hide-card' : ''} />
               );
             })}
         </div>

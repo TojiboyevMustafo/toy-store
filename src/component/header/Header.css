@@ -2,9 +2,12 @@
   display: flex;
   justify-content: space-around;
   align-items: center;
-  padding: 20px 20px;
+  padding: 20px 40px;
   background-color: #f8f8f8;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
 .header-one{
     display: flex;
@@ -12,16 +15,30 @@
     align-items: center;
     gap: 30px;
 }
+.desktop-menu{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.hamburger-menu{
+  display: none;
+}
+.header-right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
 .header-two{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 30px;
+    gap: 10px;
 }
 .one-h1{
     font-size: 24px;
     font-family: 'Varela Round', sans-serif;
     font-weight: 400;
+    cursor: pointer;
 }
 .one-h3{
     font-size: 16px;
@@ -70,4 +87,99 @@
     height: 48px;
     border-radius: 24px;
     text-align: center;
+}
+
+.cart-icon-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-badge {
+  background-color: #A5C926;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: 'Varela Round', sans-serif;
+  border-radius: 50%;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: -12px;
+  right: -14px;
+  box-shadow: 0 2px 8px rgba(165, 201, 38, 0.4);
+  box-sizing: border-box;
+  animation: badgePop 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes badgePop {
+  0% {
+    transform: scale(0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Responsive Media Queries */
+@media (max-width: 900px) {
+  .header-container {
+    padding: 16px 20px;
+  }
+  
+  .header-one {
+    gap: 20px;
+  }
+  
+  .header-show {
+    width: 80%;
+    height: auto;
+    padding: 30px 20px;
+  }
+
+  .header-show h1 {
+    font-size: 32px;
+  }
+
+  .header-center {
+    height: 80vh;
+  }
+}
+
+.hamburger-menu {
+  display: none;
+}
+
+@media (max-width: 604px) {
+  .header-container {
+    justify-content: space-between;
+    padding: 16px 40px;
+  }
+  .desktop-menu {
+    display: none;
+  }
+  .header-two .one-h3 {
+    display: none;
+  }
+  .hamburger-menu {
+    display: block;
+  }
+  .header-center {
+    height: 70vh;
+  }
+  .header-show {
+    width: 90%;
+    padding: 24px 16px;
+  }
+  .header-show h1 {
+    font-size: 28px;
+  }
+  .one-h1 {
+    font-size: 22px;
+  }
 }

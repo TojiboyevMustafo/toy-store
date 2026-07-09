@@ -17,15 +17,18 @@
 .foot-start{
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 40px 20px;
 }
 .foot-two{
     display: flex;
+    align-items: center;
     justify-content: center;
     gap: 28px;
 }
 .foot-three{
     display: flex;
+    justify-content: center;
     align-items: center;
     gap: 6px;
 }
@@ -50,4 +53,45 @@
     justify-content: space-between;
     padding: 40px 20px;
     border-top: 1px solid #b3e20a;
+}
+@media screen and (max-width: 910px){
+    .foot-start{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .foot-one-h1{
+        display: flex;
+        justify-content: left;
+    }
+}
+@media screen and (max-width: 810px){
+    .end-one{
+        display: flex;
+        flex-direction: column;
+    }
+    .end-two{
+        display: flex;
+        flex-direction: column;
+    }
+    .end{
+
+    }
+}
+@media screen and (max-width: 630px){
+    .foot{
+        padding: 0px 80px;
+    }
+}
+@media screen and (max-width: 480px){
+    .foot{
+        padding: 0px 40px;
+    }
+}
+@media screen and (max-width: 420px){
+    .foot-two{
+        display: flex;
+        flex-direction: column;
+    }
 }

@@ -22,8 +22,8 @@ const About = () => {
                         formula to write perfect ad copy</p>
                     <button className="about-btn">GET IT NOW</button>
                 </div>
-                <div>
-                    <img src={Bro} alt="Bro" />
+                <div className='about-two'>
+                    <img className='about-bro-img' src={Bro} alt="Bro" />
                 </div>
             </div>
             <div className='about-foot'>

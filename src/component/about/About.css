@@ -14,7 +14,7 @@
 }
 .about-foot{
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     gap: 15px;
     background-color: #FFFFFF;
@@ -104,4 +104,137 @@
     background-color: #A5C926;
     border-radius: 24px;
     border: none;
+}
+@media screen and (max-width: 1245px){
+    .about-h1{
+        font-size: 27px;
+    }
+    .about-btn{
+        width: 125px;
+        height: 38px;
+    }
+    .about-bro-img{
+        width: 80%;
+        height: auto;
+    }
+    .about-center{
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+    }
+    .about-one{
+        width: 400px;
+        height: auto;
+    }
+    .about-two{
+        display: flex;
+        justify-content: center;
+        width: 473px;      
+    }
+}
+@media screen and (max-width: 1050px){
+    .about-center{
+        display: flex;
+        gap: 30px;
+        margin: 120px 100px;
+    }
+    .about-two{
+        width: 650px;
+        height: auto;
+    }
+    .about-foot-one h2{
+        font-size: 18px;
+    }
+    .foot-input{
+        width: 236px;
+        height: 37px;
+    }
+    .foot-btn{
+        width: 81px;
+        height: 37px;
+    }
+}
+@media screen and (max-width: 845px){
+    .about-foot-one img{
+        width: 45px;
+        height: 45px;
+    }
+    .about-foot-one h2{
+        font-size: 14px;
+    }
+    .foot-btn{
+        width: 51px;
+        height: 27px;
+    }
+    .about-foot{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px 120px;
+        padding: 24px;
+        gap: 16px;
+        flex-wrap: wrap;
+        min-height: auto;
+    }
+    .about-foot-one,
+    .about-foot-two{
+        width: 100%;
+        max-width: 100%;
+        justify-content: center;
+    }
+    .about-foot-two{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+    .foot-input{
+        width: 307px;
+        height: 27px;
+    }
+}
+@media screen and (max-width: 770px){
+    .about-foot{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: calc(100% - 145px);
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 24px;
+        gap: 16px;
+    }
+    .about-center{
+        display: flex;
+        flex-direction: column;
+    }
+    .about-one{
+        display: flex;
+        justify-content: center;
+        align-items: center
+    }
+    .about-two{
+        width: 100%;
+    }
+}
+@media screen and (max-width: 680px){
+    .head-h1{
+        font-size: 24px;
+    }
+    .about-bro-img{
+        width: 300px;
+        height: auto;
+    }
+}
+@media screen and (max-width: 400px){
+    .about-one{
+        width: 320px;
+    }
+    .about-foot{
+        width: 235px;
+    }
+    .about-bro-img{
+        width: 250px;
+        height: auto;
+    }
 }
