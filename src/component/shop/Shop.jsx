@@ -1,4 +1,4 @@
-import './Shop.css'
+import React, { useRef } from 'react';
 import Teddy from '../../assets/teddy.png'
 import Shape from '../../assets/shape-toy.png'
 import Plush from '../../assets/plush.png'
@@ -7,6 +7,7 @@ import Friend from '../../assets/friend.png'
 import Machine from '../../assets/machine.png'
 import Camera from '../../assets/camera.png'
 import Rabbit from '../../assets/rabbit.png'
+import './Shop.css'
 
 const Shop = ({ onAddToCart }) => {
   const stuffedAnimals = [
@@ -23,6 +24,13 @@ const Shop = ({ onAddToCart }) => {
     { id: 'little-rabbit', name: 'Little Rabbit', price: 16.00, image: Rabbit, className: 'rabbit' }
   ];
 
+  const stuffedAnimalsRef = useRef(null);
+  const woodenToysRef = useRef(null);
+
+  const scrollToSection = (ref) => {
+    ref.current?.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
     <div>
         <div className="shop-container">
@@ -30,19 +38,23 @@ const Shop = ({ onAddToCart }) => {
                 <img className='shop-img' src={Teddy} alt="" />
                 <div>
                     <h1 className="shop-title">Stuffed Animals</h1>
-                    <button className="shop-button">Shop Now</button>
+                    <button className="shop-stuffed" onClick={() => scrollToSection(stuffedAnimalsRef)}>
+                      Shop Now
+                    </button>
                 </div>
             </div>
             <div className="shop-two">
                 <img className='shop-img' src={Shape} alt="" />
                 <div>
                     <h1 className="shop-title">Wooden Toys</h1>
-                    <button className="shop-button">Shop Now</button>
+                    <button className="shop-wooden" onClick={() => scrollToSection(woodenToysRef)}>
+                      Shop Now
+                    </button>
                 </div>
             </div>
         </div>
         <div className="shop-box-title">
-            <h1>Stuffed Animals</h1>
+            <h1 ref={stuffedAnimalsRef}>Stuffed Animals</h1>
         </div>
         <div className="shop-box-container">
             {stuffedAnimals.map((toy) => (
@@ -56,7 +68,7 @@ const Shop = ({ onAddToCart }) => {
             ))}
         </div>
         <div className="shop-box-title">
-            <h1>Wooden Toys</h1>
+            <h1 ref={woodenToysRef}>Wooden Toys</h1>
         </div>
         <div className="shop-box-container">
             {woodenToys.map((toy) => (
