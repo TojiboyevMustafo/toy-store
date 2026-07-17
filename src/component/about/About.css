@@ -97,6 +97,8 @@
     border: 2px solid #E5E5E5;
     color: #F8F8F8;
     border-radius: 24px;
+    color: black;
+    padding-left: 20px;
 }
 .foot-btn{
     width: 121px;

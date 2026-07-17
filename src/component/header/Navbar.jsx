@@ -31,13 +31,7 @@ const Navbar = ({ cartCount, onOpenCart }) => {
             <h3 className='one-h3'>About</h3>
             <h3 className='one-h3'>Contacts</h3>
           </div>
-          <div className='hamburger-menu'>
-            <Button
-              type='text'
-              icon={<MenuOutlined style={{ fontSize: '22px', color: '#111' }} />}
-              onClick={showDrawer}
-            />
-          </div>
+          
         </div>
       <Drawer title='ToyStore' placement='right' onClose={onClose} open={open} width={280}>
         <Menu
@@ -58,6 +52,13 @@ const Navbar = ({ cartCount, onOpenCart }) => {
               <img src={Basket} alt='' />
               {cartCount > 0 && <span className='cart-badge'>{cartCount}</span>}
             </div>
+          </div>
+          <div className='hamburger-menu'>
+            <Button
+              type='text'
+              icon={<MenuOutlined style={{ fontSize: '22px', color: '#111' }} />}
+              onClick={showDrawer}
+            />
           </div>
         </div>
       </div>  

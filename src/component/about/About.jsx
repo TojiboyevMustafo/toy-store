@@ -33,7 +33,7 @@ const About = () => {
                         <br /> & get <span>10% discount!</span> </h2>
                 </div>
                 <div className='about-foot-two'>
-                    <input className="foot-input" type="text" placeholder='' />
+                    <input className="foot-input" type="text" placeholder='Enter' />
                     <button className="foot-btn"></button>
                 </div>
             </div>
