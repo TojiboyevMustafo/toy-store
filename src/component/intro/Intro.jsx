@@ -1,9 +1,11 @@
 import React from 'react'
 import './Intro.css'
-import Contiune from '../../assets/contiune.svg'
 import videoBg from '../../assets/videos/video.mp4'
+import { useTranslation } from 'react-i18next'
 
 const Intro = () => {
+  const { t } = useTranslation()
+
   return (
     <div>
         <div className='intro-center'>
@@ -12,10 +14,9 @@ const Intro = () => {
                 <source src={videoBg} type="video/mp4" />
             </video>
             <div className="intro-title">
-                <p className='title-p'>About The Shop</p>
-                <h1 className='title-h1'>Watch Our Story</h1>
-                <p className="intro-p">There is no magic formula to write perfect ad copy. It is based on a
-                number of factors, including ad placement, demographic, even the consumer’s mood.</p>
+                <p className='title-p'>{t('intro.aboutThe')}</p>
+                <h1 className='title-h1'>{t('intro.watchOur')}</h1>
+                <p className="intro-p">{t('intro.introTitle')}</p>
             </div>
         </div>
     </div>

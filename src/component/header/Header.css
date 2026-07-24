@@ -18,6 +18,7 @@
 .desktop-menu{
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 20px;
 }
 .hamburger-menu{
@@ -155,7 +156,7 @@
   display: none;
 }
 
-@media (max-width: 604px) {
+@media (max-width: 662px) {
   .header-container {
     justify-content: space-between;
     padding: 16px 40px;

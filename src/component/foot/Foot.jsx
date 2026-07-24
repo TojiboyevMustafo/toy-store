@@ -5,20 +5,23 @@ import Facebook from '../../assets/facebook.svg'
 import Instagram from '../../assets/instagram.svg'
 import Pinterest from '../../assets/pinterest.svg'
 import Youtube from '../../assets/youtube.svg'
+import { useTranslation } from 'react-i18next'
 
 const Foot = () => {
+  const { t } = useTranslation()
+
   return (
     <div className='foot'>
       <div className='foot-start'>
         <div>
-          <h1 className='foot-one-h1'>ToyStore</h1>
+          <h1 className='foot-one-h1'>{t('toyStore')}</h1>
         </div>
         <div className='foot-two'>
-          <p className='foot-two-p'>Home</p>
-          <p className='foot-two-p'>Catalog</p>
-          <p className='foot-two-p'>Delivery</p>
-          <p className='foot-two-p'>About</p>
-          <p className='foot-two-p'>Contacts</p>
+          <p className='foot-two-p'>{t('catalog')}</p>
+          <p className='foot-two-p'>{t('catalog')}</p>
+          <p className='foot-two-p'>{t('delivery')}</p>
+          <p className='foot-two-p'>{t('aboutHeader')}</p>
+          <p className='foot-two-p'>{t('contacts')}</p>
         </div>
         <div className='foot-three'>
           <img src={Twitter} alt='' />
@@ -30,14 +33,14 @@ const Foot = () => {
       </div>
       <div className='end'>
         <div className='end-one'>
-          <p className='end-p'>Created with love by</p>
-          <p className='end-p'>Elastic Themes</p>
+          <p className='end-p'>{t('foot.by')}</p>
+          <p className='end-p'>{t('foot.company')}</p>
         </div>
         <div className='end-two'>
-          <p className='end-p'>Powered by</p>
-          <p className='end-p'>Webflow</p>
-          <p className='end-p'>Style Guide</p>
-          <p className='end-p'>Licensing</p>
+          <p className='end-p'>{t('foot.one')}</p>
+          <p className='end-p'>{t('foot.two')}</p>
+          <p className='end-p'>{t('foot.three')}</p>
+          <p className='end-p'>{t('foot.four')}</p>
         </div>
       </div>
     </div>

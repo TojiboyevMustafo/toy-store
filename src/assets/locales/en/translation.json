@@ -1,0 +1,60 @@
+{
+  "toyStore": "ToyStore",
+  "catalog":"Catalog",
+  "delivery":"Delivery",
+  "aboutHeader":"About",
+  "contact":"Contacts",
+  "cartHeader":"Cart",
+  "sayHello":"Say Hello ToyStore",
+  "free":"Free Ecommerce Template for Webflow",
+  "openCatalog":"Open Catalog",
+  "shop":{
+    "title": "Products",
+    "loading": "Loading...",
+    "error": "An error occurred while loading products.",
+    "currency": "$"
+  },"intro":{
+    "aboutThe":"About The Shop",
+    "watchOur":"Watch Our Story",
+    "introTitle":"There is no magic formula to write perfect ad copy. It is based on a number of factors, including ad placement, demographic, even the consumer’s mood."
+  }, "about":{
+    "madeFor":"Made for Webflow",
+    "simple":"Simple & Colorful Ecommerce Template for Your Business",
+    "aviable":"Available for FREE!",
+    "aboutTitle":"A successful marketing plan relies heavily on the pulling-power of advertising copy. Writing result-oriented ad copy is difficult, as it must appeal to, entice, and convince consumers to take action. There is no magic formula to write perfect ad copy",
+    "getIt":"Get It Now",
+    "subscribe":"Subscribe to our newsletter & get 10% discount!"
+  }, "photo":{
+    "nick":"@ElasticThemes",
+    "were":"We're on Instagram!",
+    "show":"See More Photos",
+    "less":"Show Less Photos"
+  }, "foot":{
+    "by":"Created with love by",
+    "company":"Elastic Themes",
+    "one":"Powered by",
+    "two":"Webflow",
+    "three":"Style Guide",
+    "four":"Licensing"
+  }, "cart":{
+    "shoppingCart":"Shopping Cart",
+    "activeCart":"Active Cart",
+    "activeEmpty":"Your cart is empty.",
+    "activeTwo":"Choose beautiful toys from our shop to add them here!",
+    "purchase":"Purchase History",
+    "purchaseFound":"No purchase history found.",
+    "purchaseTwo":"Your completed orders will be listed here.",
+    "product": "Product",
+    "price": "Price",
+    "quantity": "Quantity",
+    "total": "Total",
+    "action": "Action",
+    "remove": "Remove item",
+    "addToCart": "Add to Cart",
+    "totalPrice": "Total Price",
+    "continueShopping": "Continue Shopping",
+    "orderNow": "Order Now",
+    "orderId": "Order ID",
+    "totalPaid": "Total Paid"
+  }
+}

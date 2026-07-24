@@ -1,0 +1,65 @@
+{
+  "toyStore": "ToyStore",
+  "catalog": "Katalog",
+  "delivery": "Eltib berish",
+  "aboutHeader": "Biz haqimizda",
+  "contact": "Aloqa",
+  "cartHeader": "Savat",
+  "sayHello": "ToyStore'ga salom deng",
+  "free": "Webflow uchun bepul e-tijorat shabloni",
+  "openCatalog": "Katalogni ochish",
+  "shop": {
+    "title": "Mahsulotlar",
+    "loading": "Yuklanmoqda...",
+    "error": "Mahsulotlarni yuklashda xatolik yuz berdi.",
+    "currency": "$"
+  },
+  "intro": {
+    "aboutThe": "Do'kon haqida",
+    "watchOur": "Tariximizni tomosha qiling",
+    "introTitle": "Mukkamal reklama matnini yozishning sehrli formulasi yo'q. U ko'plab omillarga, jumladan reklama joylashuvi, demografiya va hatto xaridorning kayfiyatiga bog'liq."
+  },
+  "about": {
+    "madeFor": "Webflow uchun yaratilgan",
+    "simple": "Biznesingiz uchun oddiy va rang-barang e-tijorat shabloni",
+    "aviable": "BEPUL mavjud!",
+    "aboutTitle": "Muvaffaqiyatli marketing rejasi ko'p jihatdan reklama matnining jalb qilish kuchiga tayanadi. Natijaga qaratilgan reklama matnini yozish murakkab, chunki u iste'molchilarni jalb qilishi va harakat qilishga undashi kerak. Mukkamal reklama matnini yozishning sehrli formulasi yo'q.",
+    "getIt": "Hozir olish",
+    "subscribe": "Yangiliklarimizga obuna bo'ling va 10% chegirmaga ega bo'ling!"
+  },
+  "photo": {
+    "nick": "@ElasticThemes",
+    "were": "Biz Instagram'damiz!",
+    "show": "Ko'proq rasmlarni ko'rish",
+    "less": "Kamroq ko'rsatish"
+  },
+  "foot": {
+    "by": "Mehr bilan yaratilgan:",
+    "company": "Elastic Themes",
+    "one": "Platforma:",
+    "two": "Webflow",
+    "three": "Uslublar qo'llanmasi",
+    "four": "Litsenziyalash"
+  },
+  "cart": {
+    "shoppingCart": "Xaridlar savati",
+    "activeCart": "Aktiv savat",
+    "activeEmpty": "Savatingiz bo'sh.",
+    "activeTwo": "Ularni shu yerga qo'shish uchun do'konimizdan chiroyli o'yinchoqlarni tanlang!",
+    "purchase": "Xaridlar tarixi",
+    "purchaseFound": "Xaridlar tarixi topilmadi.",
+    "purchaseTwo": "Tugallangan buyurtmalaringiz shu yerda ko'rinadi.",
+    "product": "Mahsulot",
+    "price": "Narx",
+    "quantity": "Miqdori",
+    "total": "Jami",
+    "action": "Amal",
+    "remove": "O'chirish",
+    "addToCart": "Savatga qo'shish",
+    "totalPrice": "Umumiy narx",
+    "continueShopping": "Xaridni davom ettirish",
+    "orderNow": "Buyurtma berish",
+    "orderId": "Buyurtma IDsi",
+    "totalPaid": "Jami to'langan"
+  }
+}

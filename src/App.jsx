@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import './App.css'
+import LanguageSwitcher from './LanguageSwitcher.jsx'
 import Navbar from './component/header/Navbar'
 import Header from './component/header/Header'
 import Shop from './component/shop/Shop'
@@ -14,6 +15,23 @@ const App = () => {
   const [cart, setCart] = useState([])
   const [isCartOpen, setIsCartOpen] = useState(false)
   const [purchaseHistory, setPurchaseHistory] = useState([])
+
+  // Savat ochilganda orqa fonni qotirish
+  useEffect(() => {
+    const body = document.body;
+    const scrollY = window.scrollY;
+
+    if (isCartOpen) {
+      body.classList.add('no-scroll');
+      body.style.top = `-${scrollY}px`;
+    } else {
+      const top = body.style.top;
+      body.classList.remove('no-scroll');
+      body.style.top = '';
+      window.scrollTo(0, parseInt(top || '0') * -1);
+    }
+
+  }, [isCartOpen]);
 
   const addToCart = (product) => {
     setCart((prevCart) => {
@@ -62,6 +80,7 @@ const App = () => {
       items: cart.map((item) => ({
         id: item.id,
         name: item.name,
+        title: item.title,
         price: item.price,
         quantity: item.quantity,
         image: item.image
@@ -93,6 +112,7 @@ const App = () => {
         purchaseHistory={purchaseHistory}
         onPlaceOrder={placeOrder}
       />
+      
     </div>
   )
 }

@@ -1,9 +1,11 @@
 import React, { useState } from 'react'
 import './Photo.css'
 import PhotoCard from './component/PhotoCard'
+import { useTranslation } from 'react-i18next'
 
 const Photo = () => {
   const [showAll, setShowAll] = useState(false)
+  const { t } = useTranslation()
   
   // 12 ta elementli massiv
   const allCards = Array.from({ length: 12 }, (_, index) => index)
@@ -11,8 +13,8 @@ const Photo = () => {
   return (
     <div className='photo'>
         <div className='photo-head'>
-            <p className='photo-p'>@ElasticThemes</p>
-            <h1 className='photo-h1'>We're on Instagram!</h1>
+            <p className='photo-p'>{t('photo.nick')}</p>
+            <h1 className='photo-h1'>{t('photo.were')}</h1>
         </div>
         
         <div className='photo-cards'>
@@ -28,7 +30,7 @@ const Photo = () => {
         </div>
         <div className='photo-btn-wrapper'>
             <button type="button" className='photo-btn' onClick={() => setShowAll((prev) => !prev)}>
-                {showAll ? 'Show Less Photos' : 'See More Photos'}
+                {showAll ? t('photo.less') : t('photo.show')}
             </button>
         </div>
     </div>

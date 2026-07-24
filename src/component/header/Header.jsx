@@ -1,16 +1,19 @@
 import './Header.css'
+import { useTranslation } from 'react-i18next'
 
 const Header = () => {
+  const { t } = useTranslation()
+
   return (
     <div className='header-center'>
       <div className='header-show'>
-        <p>Say Hello to ToyStore!</p>
+        <p>{t('sayHello')}</p>
         <h1>
-          Free Ecommerce
+          {t('free').split(' ')[0]} {t('free').split(' ')[1]}
           <br />
-          Template for Webflow
+          {t('free').split(' ').slice(2).join(' ')}
         </h1>
-        <button className='show-btn'>Open Catalog</button>
+        <button className='show-btn'>{t('openCatalog')}</button>
       </div>
     </div>
   )
